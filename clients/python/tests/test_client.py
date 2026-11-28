@@ -6,6 +6,8 @@ from decimal import Decimal
 from urllib.parse import parse_qs, urlsplit
 
 from lens_client import (
+import utils.transport
+import utils.session
     CandleResponse,
     LensAPIError,
     LensClient,
